@@ -6,17 +6,60 @@ This repository documents my progression through Python by applying newly learne
 
 ## Learning Goals
 
-* Build a strong foundation in Python
-* Practice programming through hands-on projects
-* Improve problem-solving skills
-* Develop clean and readable code
-* Track learning progress over time
+- Build a strong foundation in Python
+- Practice programming through hands-on projects
+- Improve problem-solving skills
+- Learn to write reusable functions
+- Develop clean and readable code
+- Apply programming concepts through practical projects
+- Track learning progress over time
 
 ## Projects
 
-| No. | Project                  | Concepts Practiced                                        |
-| --- | ------------------------ | --------------------------------------------------------- |
-| 01  | Student Marks Calculator | Variables, Input, Lists, Built-in Functions, Conditionals |
+| No. | Project | Concepts Practiced |
+|---|---|---|
+| 01 | [Student Marks Calculator](./project-01-student-marks-calculator/) | Variables, Input, Lists, Built-in Functions, Conditionals |
+| 02 | [Number Utility](./project-02-number-utility/) | Functions, Conditionals, Loops, User Input, Modulus, Mathematical Operations |
+
+## Project Details
+
+### 01. Student Marks Calculator
+
+A beginner Python program for calculating and displaying student marks.
+
+**Concepts practiced:**
+
+- Variables
+- User Input
+- Lists
+- Built-in Functions
+- Conditional Statements
+
+---
+
+### 02. Number Utility
+
+A menu-driven Python program that performs common numerical operations.
+
+**Features:**
+
+- Even/Odd checker
+- Prime number checker
+- Factorial calculator
+
+**Concepts practiced:**
+
+- Functions
+- Conditional Statements
+- `for` Loops
+- `range()`
+- Modulus Operator
+- Mathematical Operations
+- User Input
+- `return` Statement
+- f-strings
+
+---
 
 ## Repository Structure
 
@@ -27,23 +70,46 @@ python-foundations/
 │   ├── main.py
 │   └── README.md
 │
+├── project-02-number-utility/
+│   ├── main.py
+│   └── README.md
+│
 └── README.md
 ```
 
-## Future Topics
+## Learning Progress
+
+### Completed
+
+- [x] Variables
+- [x] User Input
+- [x] Lists
+- [x] Built-in Functions
+- [x] Conditional Statements
+- [x] Functions
+- [x] Loops
+- [x] Basic Mathematical Operations
+
+### Upcoming
 
 Future projects will cover:
 
-* Loops
-* Functions
-* Sets and Tuples
-* Dictionaries
-* File Handling
-* Object-Oriented Programming
-* Error Handling
-* Databases
-* Web Development
+- [ ] Sets and Tuples
+- [ ] Dictionaries
+- [ ] File Handling
+- [ ] Error Handling
+- [ ] Object-Oriented Programming
+- [ ] Modules and Packages
+- [ ] Databases
+- [ ] APIs
+- [ ] Web Development
+
+## Goal
+
+The goal of this repository is not just to complete projects, but to progressively apply Python concepts in increasingly practical and challenging programs.
+
+As I learn new concepts, new projects will be added to document my progress and strengthen my programming fundamentals.
 
 ---
 
-This repository is continuously updated as new concepts and projects are completed.
+**This repository is continuously updated as new concepts and projects are completed.**
